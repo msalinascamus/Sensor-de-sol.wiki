@@ -20,7 +20,7 @@ Los fotodiodos se pueden utilizar en dos modos: fotovoltaico o fotoconductivo
 
 - HAMAMATSU G1735 --> Spectral response range = 400 a 760 nm, Peak sensitivity wavelength = 710 nm, dark current = 0.1nA (Vr = 10V), effective area = 1.66 mm², operative temperature = -30 a 80°C
 - OSRAM SFH213 --> Spectral response range = 400 a 1100 nm, Peak sensitivity wavelength = 850 nm, dark current = 1nA (Vr = 20V), effective area = 1 mm², operative temperature = -40 a 100°C, reverse light current = 90uA
-- T1670P --> Spectral response range = 390 a 800 nm, Peak sensitivity wavelength = 560 nm, dark current = 0.1nA (Vr = 10V), effective area = 0.27 mm², operative temperature = -40 a 100°C, reverse light current = 138nA
+- BPW21R --> Spectral response range = 440 to 620, Peak sensitivity wavelength = 540 nm, dark current = 0.2nA (Vr = 10V), effective area = 7.5 mm², operative temperature = -55 a 125°C, reverse light current = 4.5uA
 
 
 
